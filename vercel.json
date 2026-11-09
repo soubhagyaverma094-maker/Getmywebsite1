@@ -51,6 +51,10 @@
     { "source": "/services/signature-website", "destination": "/signature-website/", "permanent": true },
     { "source": "/services/ai-automations", "destination": "/ai-automations/", "permanent": true },
     { "source": "/services/agentic-ai", "destination": "/agentic-ai/", "permanent": true },
-    { "source": "/services/ai-videos", "destination": "/ai-videos/", "permanent": true }
+    { "source": "/services/ai-videos", "destination": "/ai-videos/", "permanent": true },
+    { "source": "/services/signature-website/", "destination": "/signature-website/", "permanent": true },
+    { "source": "/services/ai-automations/", "destination": "/ai-automations/", "permanent": true },
+    { "source": "/services/agentic-ai/", "destination": "/agentic-ai/", "permanent": true },
+    { "source": "/services/ai-videos/", "destination": "/ai-videos/", "permanent": true }
   ]
 }

@@ -11,6 +11,9 @@ GetMyWebsite designs, launches, and scales the site, the workflows behind it, an
 - Founder: Soubhagya Verma
 - About: https://getmywebsite.co.in/about/
 - Founder portfolio: https://soubhagya-verma-site.vercel.app/
+- Area served: India
+- NAP: GetMyWebsite, India. getmywebsite121@gmail.com. +91 83599 22242. +91 72240 74444.
+- Country entity: https://www.wikidata.org/wiki/Q668
 
 ## Services
 
